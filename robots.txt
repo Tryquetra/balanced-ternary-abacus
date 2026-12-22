@@ -3,28 +3,44 @@ User-agent: *
 Allow: /
 Allow: /llms.txt
 Allow: /llms-full.txt
+Disallow: /4od3/
+Disallow: /cdn-cgi/zaraz/
 
 # Explicitly allow common AI crawlers
 User-agent: GPTBot
 Allow: /
+Disallow: /4od3/
+Disallow: /cdn-cgi/zaraz/
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /4od3/
+Disallow: /cdn-cgi/zaraz/
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /4od3/
+Disallow: /cdn-cgi/zaraz/
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /4od3/
+Disallow: /cdn-cgi/zaraz/
 
 User-agent: Claude-Web
 Allow: /
+Disallow: /4od3/
+Disallow: /cdn-cgi/zaraz/
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /4od3/
+Disallow: /cdn-cgi/zaraz/
 
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /4od3/
+Disallow: /cdn-cgi/zaraz/
 
 # Sitemap for better indexing
 Sitemap: https://bta.robsoncassiano.software/sitemap.xml
