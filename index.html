@@ -79,8 +79,12 @@
           "browserRequirements": "Requires JavaScript. Requires HTML5.",
           "author": { "@id": "https://www.robsoncassiano.software/#mentor" },
           "publisher": { "@id": "https://bta.robsoncassiano.software/#organization" },
+          "maintainer": [
+            { "@id": "https://www.robsoncassiano.software/#mentor" },
+            { "@id": "https://bta.robsoncassiano.software/#organization" }
+          ],
           "license": "https://opensource.org/licenses/MIT",
-          "image": "https://raw.githubusercontent.com/Tryquetra/balanced-ternary-abacus/refs/heads/main/assets/triquetra.webp",
+          "image": "https://bta.robsoncassiano.software/assets/triquetra.webp",
           "offers": {
             "@type": "Offer",
             "price": "0",
@@ -91,7 +95,6 @@
             "Real-time LaTeX math rendering",
             "Direct decimal input to abacus bead positioning",
             "Interactive addition and subtraction tutorials",
-            "Accessible keyboard navigation (WCAG 2.1)",
             "Game mode with a difficulty ramp",
             "Multi-language support (PT-BR/EN-US)",
             "PWA support for offline use"
@@ -105,7 +108,7 @@
           "logo": {
             "@type": "ImageObject",
             "@id": "https://bta.robsoncassiano.software/#logo",
-            "url": "https://raw.githubusercontent.com/Tryquetra/balanced-ternary-abacus/refs/heads/main/assets/favicons/apple-touch-icon.png",
+            "url": "https://bta.robsoncassiano.software/assets/favicons/apple-touch-icon.png",
             "caption": "Simple Software"
           },
           "founder": { "@id": "https://www.robsoncassiano.software/#mentor" },
@@ -128,7 +131,12 @@
           "image": "https://treinamento.robsoncassiano.software/img/mentor/robson-cassiano-mentor.webp",
           "url": "https://www.robsoncassiano.software/",
           "worksFor": { "@type": "Organization", "name": "Epic Games" },
-          "alumniOf": { "@type": "Organization", "name": "University of Cambridge (CELTA Certification)" },
+          "hasCredential": {
+            "@type": "EducationalOccupationalCredential",
+            "name": "Cambridge CELTA",
+            "credentialCategory": "Certificate",
+            "recognizedBy": { "@type": "Organization", "name": "University of Cambridge" }
+          },
           "knowsAbout": [
             "Software Engineering",
             "Balanced Ternary Computing",
@@ -150,62 +158,6 @@
             "https://www.facebook.com/RobsonCassianoSoftware/",
             "https://randintn.substack.com",
             "https://beacons.ai/robson.cassiano/portflio"
-          ]
-        },
-        {
-          "@type": "BreadcrumbList",
-          "@id": "https://bta.robsoncassiano.software/#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "https://bta.robsoncassiano.software/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Ábaco Ternário Balanceado",
-              "item": "https://bta.robsoncassiano.software/"
-            }
-          ]
-        },
-        {
-          "@type": "FAQPage",
-          "@id": "https://bta.robsoncassiano.software/#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "O que é um ábaco ternário balanceado?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "É um instrumento de cálculo que utiliza a base 3 com os dígitos -1, 0 e +1, em vez da base decimal ou binária comum. É fundamental para entender sistemas como o computador soviético Setun."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Como funciona a lógica ternária balanceada?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Diferente do binário convencional, a lógica ternária balanceada utiliza três estados simétricos: negativo (-1), neutro (0) e positivo (+1). Isso viabiliza a representação de números negativos sem a necessidade de um bit de sinal separado."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual foi o computador histórico que utilizou lógica ternária balanceada?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "O computador soviético Setun, desenvolvido em 1958 na Universidade Estatal de Moscou sob a liderança de Nikolai Brusentsov, operava inteiramente com lógica ternária balanceada e arquitetura de trits."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Por que o sistema ternário balanceado é eficiente?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "O sistema ternário balanceado atinge alta eficiência de representação e simplicidade aritmética, permitindo inverter sinais diretamente e dispensando bits dedicados para números negativos."
-              }
-            }
           ]
         }
       ]
@@ -286,16 +238,6 @@
     fetchpriority="high">
   <main class="container mx-auto p-8 bg-gray-800 rounded-2xl shadow-lg">
     <h1 id="main-title" class="text-3xl font-bold mb-6 text-center text-teal-300">Ábaco Ternário Balanceado</h1>
-
-    <!-- Answer Engine Optimization: Core Definitions (Visually hidden but crawlable) -->
-    <div class="sr-only">
-      <h2>O que é o Hei-San-Ban?</h2>
-      <p>Hei-San-Ban é um simulador de ábaco ternário balanceado projetado para fins educacionais. Ele demonstra como
-        números são representados usando a base 3 com dígitos {-1, 0, 1}.</p>
-      <h2>What is Balanced Ternary?</h2>
-      <p>Balanced ternary is a non-standard positional numeral system. It is a ternary system where digits have the
-        values -1, 0, and 1. It is used in some computing architectures like the Setun computer.</p>
-    </div>
 
     <p id="description" class="text-center text-gray-400 mb-8">Clique nas contas para somar (+1) ou subtrair (-1) e ver
       a representação matemática.</p>
